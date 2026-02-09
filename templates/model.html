@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep learning models</title>
+</head>
+
+<body>
+    {% include 'navbar.html' %}
+
+    <div class="container-fluid p-5 bg-primary">
+        <div class="container bg-primary-subtle p-4 " style="min-width: 360px; width: 60%;">
+            <h3 class="fw-semibold text-center">
+                Unveiling the Power of AI: A Deep Dive into Roadmender's Cutting-Edge Models.
+            </h3>
+            <hr>
+            <p class="fs-custom">
+                Welcome to the heart of Roadmender's innovation. This page provides a glimpse into the sophisticated
+                deep learning models that power our pothole detection technology. Explore the intricacies of our
+                carefully crafted Convolutional Neural Networks (CNNs), including MobileNet and InceptionResNet, and
+                understand how these cutting-edge architectures work together to deliver unparalleled accuracy and
+                efficiency in identifying and mapping road defects. Gain valuable insights into the technological
+                foundation that drives our mission to create safer and smoother roads for all.
+            </p>
+        </div>
+    </div>
+    <hr class="border-white opacity-100 m-0">
+    <div class="container-fluid bg-primary p-4">
+        <h1 class="text-center fw-semibold text-white">Algorithms Used for Model Training</h1>
+        <div class="row p-3 d-flex justify-content-center gap-2 rounded">
+
+            <div class="col-md-3 p-3 shadow hover-card card-red">
+                <img src="../static/images/model/cnn.webp" alt="CNN Model" class="img-fluid">
+                <h2 class="text-center fw-semibold">CNN</h2>
+                <hr class="opacity-100">
+                <p class="fs-5">
+                    At the core of our pothole detection model lies a powerful suite of Convolutional Neural Networks
+                    (CNNs). CNNs excel at processing images by efficiently extracting relevant features such as edges,
+                    shapes, and textures. This ability to identify intricate patterns within road surface images is
+                    crucial for accurately pinpointing potholes, ensuring high precision and reliability in our
+                    detection system.
+                </p>
+            </div>
+
+            <div class="col-md-4 p-3 shadow hover-card card-red">
+                <img src="../static/images/model/MobileNet.png" alt="MobileNet Model" class="img-thumbnail">
+                <h2 class="text-center fw-semibold ">MobileNet</h2>
+                <hr class="opacity-100">
+                <p class="fs-5">
+                    To enhance efficiency and optimize performance, our model incorporates MobileNet architecture.
+                    Known for its lightweight design and computational efficiency, MobileNet significantly reduces the
+                    model's size and computational requirements, allowing for faster processing and deployment on
+                    resource-constrained devices. This efficiency translates to quicker analysis and faster feedback for
+                    road maintenance crews, enabling more rapid response times to reported pothole issues.
+                </p>
+            </div>
+
+            <div class="col-md-4 p-3 shadow hover-card card-red">
+                <img src="../static/images/model/inceptionv3.png" alt="InceptionResNet Model" class="img-fluid">
+                <h2 class="text-center fw-semibold">InceptionResNet</h2>
+                <hr class="opacity-100">
+                <p class="fs-5">
+                    To further enhance the model's accuracy and robustness, we leverage the power of InceptionResNet, a
+                    sophisticated architecture that combines the strengths of Inception and ResNet. This powerful
+                    combination allows the model to learn deeper and more intricate features from the image data,
+                    resulting in superior performance in detecting potholes, even in challenging conditions like varying
+                    lighting and weather.
+                </p>
+            </div>
+        </div>
+    </div>
+    {% include 'footer.html' %}
+
+
+</body>
+
+</html>

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roadmender</title>
+</head>
+
+<body>
+    {% include 'navbar.html '%}
+
+    <div class="container-fluid bg-primary g-0" style="max-height: 600px;overflow: hidden;">
+        <img src="../static/images/bg/bg.jpg" alt="" class="img-fluid">
+    </div>
+    <div class="container-fluid bg-primary">
+        <div class="row d-flex justify-content-center align-items-center gap-2 p-3">
+            <div class="col-md-6 p-4 bg-primary-subtle">
+                <h3 class="text-center fw-semibold ">Making Roads Smoother, Journeys Easier.</h3>
+                <hr class="opacity-100">
+                <p class="fs-5 ">
+                    Welcome to Roadmender, the innovative web application powered by deep learning that's
+                    revolutionizing road maintenance. We utilize cutting-edge AI technology to accurately detect and map
+                    potholes, enabling efficient and targeted repairs. By seamlessly connecting citizens, authorities,
+                    and maintenance crews, Roadmender empowers communities to actively participate in improving their
+                    local infrastructure. Join us in creating safer and smoother roads for all.
+                </p>
+            </div>
+            <div class="col-md-4 p-4 bg-primary-subtle  hover-card" style="height: fit-content;">
+                <h3 class="fw-semibold  text-center">How It Works </h3>
+                <hr class="opacity-100">
+                <div class="bg-primary-subtle">
+                    <div class="d-flex align-items-center gap-5 p-3">
+                        <p class="fs-5 ">Upload Road image</p>
+                        <img src="../static/images/bg/uploadingIcon.png" alt="" height="50" width="50">
+                    </div>
+                    <div class="d-flex align-items-center gap-5 p-3">
+                        <p class="fs-5 ">Get a results in Seconds</p>
+                        <img src="../static/images/bg/loading.png" alt="" height="50" width="50">
+                    </div>
+                    <div class="d-flex align-items-center gap-5 p-3">
+                        <p class="fs-5 ">Try it now</p>
+                        <a href="/login" class="btn btn-primary">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    {% include 'footer.html' %}
+
+</body>
+
+</html>
